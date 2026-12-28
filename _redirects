@@ -27,6 +27,12 @@
 /survey.html                   /contact/      301!
 /proheart-consent-form.html    /              301!
 
+# Old Weebly blog posts and uploaded PDFs (Simparica flyers, new client form).
+# Found 404ing with impressions in Search Console at the 12/28/2026 7-day check.
+/lah-blog                      /              301!
+/lah-blog/*                    /              301!
+/uploads/*                     /services/     301!
+
 # Legacy preview link — the v2 design was promoted to the site root on 9/14/2026,
 # so /mockup/ would otherwise still serve the stale v1 page. Preview URLs already
 # shared with the client point here; force them to the live homepage.
